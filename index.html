@@ -140,6 +140,11 @@
   .acc-body p:last-child{margin-bottom:0}
   .acc-body a{color:var(--gold)}
   @media (prefers-reduced-motion:reduce){ .acc summary::before{transition:none} }
+  /* Side projects: the least prominent part of the page, plain links below About, no cards. */
+  .side .section-head{font-size:1rem; color:var(--muted)}
+  .side ul{margin:0; padding:0; list-style:none; color:var(--muted)}
+  .side li{margin:0 0 8px}
+  .side a{color:var(--gold)}
   .cta{margin-top:auto; padding-top:16px; font-weight:600; color:var(--gold)}
   footer{margin-top:40px; padding-top:16px; border-top:1px solid var(--line); color:var(--muted); font-size:.9rem}
   footer a{color:var(--gold)}
@@ -223,6 +228,15 @@
           manuals), pick an ultimate, and share the finished build as a link.</p>
       </div>
     </details>
+  </section>
+
+  <section class="side" aria-labelledby="side-title">
+    <h2 class="section-head" id="side-title">Side projects</h2>
+    <ul>
+      <li><a href="https://mlmariss.github.io/tax/">How much is your government charging you?</a>
+        Every country's tax take against what its people get back, rebuilt from World Bank, UNDP,
+        OECD and UNU-WIDER data.</li>
+    </ul>
   </section>
 
   <footer>
