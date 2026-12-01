@@ -28,6 +28,7 @@ address. This repo only owns the root.
 | `https://www.youtube.com/@MLMariss` | (YouTube) | The main profile: PC gaming guides and Steam deal breakdowns |
 | `https://mlmariss.github.io/SteamQTPD/` | `MLMariss/SteamQTPD` | QTPD: ranks Steam games by well-reviewed hours per dollar |
 | `https://mlmariss.github.io/DawnWalker/` | `MLMariss/DawnWalker` | The Blood of Dawnwalker skill tree planner |
+| `https://mlmariss.github.io/tax/` | `MLMariss/MLMariss.github.io` (this repo, `tax/`) | Side project: tax vs what you get back, by country |
 
 ```
                  www.youtube.com/@MLMariss   (main profile)
@@ -60,6 +61,9 @@ address. This repo only owns the root.
   terms. The QTPD entry is a short version of QTPD's own text and links to its "Ways to use
   QTPD" section (`/SteamQTPD/#ways-to-use`): the full keyword-bearing copy lives on the QTPD page,
   so this page points to it rather than competing with it for the same searches.
+- **Side projects:** the least prominent part of the page, below About: a small heading and
+  plain text links, no cards. Side projects are not tools, so they get no card, no About entry
+  and no mention in the `Person` description.
 
 ### Search files in this repo
 
@@ -67,9 +71,9 @@ address. This repo only owns the root.
   verification tag (removing it un-verifies the property), and the `WebSite` + `Person`
   structured data.
 - `robots.txt`: allows all crawlers and lists one `Sitemap:` line per project.
-- `sitemap.xml`: lists the home page only, with `<lastmod>` set to the date of the last real
-  content change (update it when the page's text changes, not on every edit). Each project keeps
-  its own sitemap in its own repo.
+- `sitemap.xml`: lists the pages this repo serves (the home page and `tax/`), each with
+  `<lastmod>` set to the date of its last real content change (update it when the page's text
+  changes, not on every edit). Each project in its own repo keeps its own sitemap.
 - `404.html`: the "page not found" page for mistyped addresses under `mlmariss.github.io`.
   GitHub Pages sends it with a real 404 status. It links home, the channel and every tool, with
   absolute links because it can be served at any path.
@@ -80,6 +84,19 @@ address. This repo only owns the root.
   `Person` image in the structured data.
 - `og-image.png`: the 1200×630 preview image shown when the home page is shared.
 - `.nojekyll`: serves the files as-is, without GitHub's Jekyll build.
+
+### Side project: `tax/`
+
+- `tax/index.html`: "How much is your government charging you?", a rebuild of Alessandro
+  Palombo's tax vs what-you-get-back chart from the data it cites. One self-contained page: the
+  data, the round flags and the CSV/Excel export are all inside it. It links back to the home
+  page from its footer.
+- `tax/og-image.png`: its 1200×630 share preview, a screenshot of the chart with the country
+  list closed.
+- `tax/fonts/`: Inter and Libre Caslon Text (Latin subset), served from this site instead of
+  Google Fonts so the page loads nothing from other sites. Both are under the SIL Open Font
+  License; the licence texts sit next to the font files.
+- It is listed in this repo's `sitemap.xml`, so `robots.txt` needs no new line for it.
 
 ### Newest-video files (written by a workflow, not by hand)
 
